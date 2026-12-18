@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EvacuAR - Zona Prohibida</title>
+
+    <script type="module"
+        src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js">
+    </script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            background: #f2f4f7;
+            color: #222;
+        }
+
+        h1 {
+            color: #b22222;
+        }
+
+        model-viewer {
+            width: 100%;
+            height: 65vh;
+            min-height: 350px;
+            background-color: white;
+            border-radius: 12px;
+        }
+
+        p {
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>EvacuAR - Zona Prohibida</h1>
+
+    <p>Modelo tridimensional: Señal de Zona Prohibida</p>
+
+    <model-viewer
+        src="./Zona_Prohibida.glb"
+        alt="Modelo 3D de zona prohibida"
+        camera-controls
+        auto-rotate
+        shadow-intensity="1"
+        ar
+        ar-modes="scene-viewer webxr"
+        loading="eager">
+    </model-viewer>
+
+    <p>
+        Esta señal representa un área restringida
+        a la que no se debe ingresar durante
+        las actividades de prevención y evacuación.
+    </p>
+
+</body>
+</html>
